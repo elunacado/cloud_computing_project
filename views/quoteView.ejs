@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quote</title>
+</head>
+<body>
+    <p>Submit a new quote: </p>
+    <form action="/" method="POST">
+        <p>Quote</p>
+        <input type="text" name="quote" required>
+        <p>Author</p>
+        <input type="text" name="author" required>
+        <p>
+            <button type="submit">Submit</button>
+        </p>
+    </form>
+    <h1>Saved Quotes</h1>
+    <ul>
+        <% quotes.forEach(quote => { %>
+            <li><strong><%= quote.quote %></strong> - <em><%= quote.author %></em></li>
+        <% }) %>
+    </ul>
+</body>
+</html>
